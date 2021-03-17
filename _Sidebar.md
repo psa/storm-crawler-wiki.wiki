@@ -9,16 +9,16 @@
     - [ParseFilters](ParseFilters)
     - [URLFilters](URLFilters)
   - Bolts
-    - [JSoupParserBolt](JSoupParserBolt)
-    - [SiteMapParserBolt](SiteMapParserBolt)
     - [FetcherBolt(s)](FetcherBolt(s))
     - [IndexingBolts](IndexingBolts)
+    - [JSoupParserBolt](JSoupParserBolt)
+    - [SiteMapParserBolt](SiteMapParserBolt)
   - Protocol
     - [HTTPProtocol](HTTPProtocol)
     - [Protocols](Protocols)
   - Metadata
     - [MetadataTransfer](MetadataTransfer)
 - Resources
-  - [Presentations](Presentations)
   - [Powered-By](Powered-By)
+  - [Presentations](Presentations)
 - [Sponsors](Sponsors)
