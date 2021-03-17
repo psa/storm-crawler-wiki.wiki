@@ -1,8 +1,8 @@
 # Welcome to the storm-crawler wiki!
 
 ## Getting Started
-* [Introduction](Start/Introduction)
-* [Configuration](Start/Confiuration): how to configure the storm-crawler
+* [[Introduction]]
+* [[Configuration]]: how to configure the storm-crawler
 * [Registering Metadata for Serialization](Start/Registering-Metadata-for-Serialization): If your topology doesn't extend `ConfigurableTopology`, you will need to manually register storm-crawler's `Metadata` class for serialization in Storm.
 * [Status Streams](Start/statusStream.md): Understanding how streams are used in Storm Crawler
 * [Debug with Eclipse](Start/Debug-with-Eclipse)
